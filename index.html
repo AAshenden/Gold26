@@ -1,34 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>PTHS Gold Party 2026</title>
-
-    <link rel="stylesheet" href="css/style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Gold Party 26 main site page">
+	<title>PTHS Gold Party 2026</title>
+	<link rel="stylesheet" href="css/style.css">
+	<script src="js/main.js" defer></script> <!--this is for smooth scrolling when clicking a link on the same page-->
+	<!--dont forget favicon <link rel="icon" type="image/x-icon" href="favicon.ico"> -->
 </head>
 
 <body>
-    <p>
-        Header with quick access bar.
-        <br>Then title with gold party and group image on the side.
-    </p>
-    <p>
-        Sliding images of photos.
-        <br>What we stand for.
-        <br>paragraph. 
-    </p>
-    <p>
-        Learn more.
-        <br>Policies, our candidate, trivia
-    </p>
-    <p>
-        Suggestions/comments/concerns
-    </p>
-    <p>
-        Footer, approved by cooper carlon,
-        <br>site by aiden and sean
-    </p>
+
+	<!--banner/header part-->
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Party Name home">PTHS Gold Party</a>
+		<nav class="quick-nav" aria-label="Quick access">
+			<a href="#home">top</a>
+			<a href="#members">scroll1</a>
+			<a href="#values">scroll2</a>
+			<a href="#learn-more">scroll3</a>
+			<a href="#suggestions">scroll4</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero section-anchor" id="home">
+			<div class="hero-copy">
+				<p class="eyebrow">AP Government & Politics · 2026</p>
+				<h1>The Gold Party</h1>
+				<p class="slogan">slogan here</p>
+				<p class="hero-intro">there could be something here but also remember to change text to have gold texture. ALSO dont forget to eventually add the commercial below this</p>
+			</div>
+			
+			<img class="hero-image" src="images/placeholdergroup.gif" alt="AIDEN ADD ALT TEXT">
+			
+		</section>
+
+		<div class="image-divider" role="img" aria-label="Decorative image divider">				<!--GOLD RIBBON-->
+			<span><img class="break-image" src="images/placeholder5.jpg" alt="ribbon"> aiden please remember to fix this part</span>
+		</div>
+
+		<section class="members section-anchor" id="members">
+			<div class="section-heading">
+				<h2>Our Team</h2>
+				<p>do i need any sub text here</p>
+			</div>
+			<div class="member-grid">
+			
+				<figure class="member-card">
+					<img class="member-image" src="images/placeholdermember.gif" alt="AIDEN ALT TEXT">
+					<figcaption>
+						<strong>name</strong>
+						<span>position</span>
+					</figcaption>
+				</figure>
+				<!-- aiden this is where you add other people. just add more <figure> -->
+			</div>
+		</section>
+
+		<section class="values section-anchor" id="values">
+			<div class="values-copy">
+				<h2>What We Stand For</h2>
+				<p>aiden change this text please and make it actually go to other side of page instead of just the left side thakn you</p>
+			</div>
+			
+			<!--
+			<div class="values-side">
+				<div class="value-point"><span>01</span><p><strong>[Priority One]</strong><br>A one-sentence summary of this idea.</p></div>
+				<div class="value-point"><span>02</span><p><strong>[Priority Two]</strong><br>A one-sentence summary of this idea.</p></div>
+				<div class="value-point"><span>03</span><p><strong>[Priority Three]</strong><br>A one-sentence summary of this idea.</p></div>
+			</div>
+			
+			AIDEN YOU HAVE TO EDIT THE CSS FOR values-side AND values-copy!!!!!! -->
+		</section>
+
+		<div class="image-divider divider-two" role="img" aria-label="Decorative image divider">				<!--GOLD RIBBON aiden why does it specify divider-two and divider-three -->
+			<span>Humans share 50% of their DNA with bananas.</span>
+		</div>
+
+		<section class="learn-more section-anchor" id="learn-more">
+			<div class="section-heading">
+				<h2>Learn More</h2>
+				<p>Choose a topic to learn more about</p>
+			</div>
+			
+			<div class="learn-grid">
+				<a class="learn-card" href="WEBSITE-HERE.html">
+					<h3>Our Policies</h3>
+					<p>read up</p>
+				</a>
+				
+				<a class="learn-card" href="WEBSITE-HERE.html">
+					<h3>Our Candidate</h3>
+					<p>aiden please figure out how to get images here instead of the text</p>
+				</a>
+				
+				<a class="learn-card" href="WEBSITE-HERE.html">
+					<h3>Trivia?</h3>
+					<p>figure out how to move heading text out of box</p>
+				</a>
+			</div>
+		</section>
+
+		<div class="image-divider divider-three" role="img" aria-label="Decorative image divider">				<!--GOLD RIBBON-->
+			<span>Mangoes are related to -wait why is this one green?</span>
+		</div>
+
+		<section class="suggestions section-anchor" id="suggestions">
+			<div class="suggestions-copy">
+				<h2>Suggestions</h2>
+				<p>Have an idea or something you think we should consider? Use the form to share your thoughts.</p>
+				<p> maybe add an image here or something idk </p>
+			</div>
+			
+			<div class="form-frame">
+				<!-- REPLACE LATER WITH THE FORM
+				 Example: <iframe src="GOOGLE_FORM_EMBED_URL" title="Suggestions form" width="100%" height="520" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+				-->
+				<p>remove this and add embed form 🍌 ← banana </p>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<p>Approved by Cooper Carlon</p>
+		<p>add awesome signature here</p>
+		<small>Site developed by Aiden Ashenden & Sean Gyongyosi</small>
+	</footer>
+	
+</body>
+
 </html>
