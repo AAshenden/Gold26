@@ -1,11 +1,11 @@
 :root {
-	--ink: #20252d;
-	--muted: #68717d;
-	--paper: #f7f6f2;
-	--white: #ffffff;
-	--accent: #b44f3d;
-	--accent-dark: #873b30;
-	--line: #deded8;
+	--ink: #2d2a20;
+	--muted: #bdb298;
+	--paper: #121211;
+	--black: #000000;
+	--accent: #d4b202;
+	--accent-dark: #877102;
+	--line: #404040;
 	--header-height: 76px;
 	--content-width: 1180px;
 }
@@ -41,11 +41,9 @@ h1 { max-width: 620px; margin-bottom: 20px; font-size: clamp(3rem, 6.5vw, 6rem);
 .image-placeholder span { font-size: .78rem; font-weight: 900; letter-spacing: .14em; }
 .image-placeholder small { margin-top: 8px; font-size: .76rem; }
 .hero-image { min-height: 390px; aspect-ratio: 1.18; border-radius: 3px; }
-.image-divider { min-height: 112px; display: flex; justify-content: center; align-items: center; background: #d8d2c8; border-block: 1px solid #c9c2b8; color: #716b62; }
+.image-divider { min-height: 20px; display: flex; justify-content: center; align-items: center; background: #d8d2c8; border-block: 1px solid #c9c2b8; color: #716b62; }
 .image-divider span { font-size: .72rem; font-weight: 800; letter-spacing: .2em; }
-.divider-two { background: #e4ded5; }
-.divider-three { background: #d2d8d4; }
-.members { background: var(--white); }
+.members { background: var(--black); }
 .section-heading { max-width: 680px; margin: 0 auto 42px; text-align: center; }
 h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.05; letter-spacing: -.05em; }
 .section-heading > p:last-child { color: var(--muted); }
@@ -63,7 +61,7 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 .value-point > span { color: var(--accent); font-size: .78rem; font-weight: 900; letter-spacing: .1em; padding-top: 3px; }
 .value-point p { margin: 0; color: var(--muted); font-size: .9rem; }
 .value-point strong { display: inline-block; margin-bottom: 4px; color: var(--ink); font-size: 1rem; }
-.learn-more { background: var(--white); }
+.learn-more { background: var(--black); }
 .learn-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .learn-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; min-height: 250px; padding: 27px; border: 1px solid var(--line); background: var(--paper); text-decoration: none; transition: transform .2s ease, border-color .2s ease; }
 .learn-card:hover, .learn-card:focus-visible { transform: translateY(-4px); border-color: var(--accent); }
@@ -74,16 +72,16 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 .suggestions { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(35px, 7vw, 100px); align-items: start; }
 .suggestions-copy > p:not(.eyebrow) { color: var(--muted); }
 .form-note { padding-left: 15px; border-left: 3px solid var(--accent); font-size: .88rem; }
-.form-frame { min-height: 400px; padding: 14px; background: var(--white); border: 1px solid var(--line); }
+.form-frame { min-height: 400px; padding: 14px; background: var(--black); border: 1px solid var(--line); }
 .form-placeholder { min-height: 370px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 30px; text-align: center; border: 1px dashed #c7c3bb; color: var(--muted); }
 .form-icon { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 18px; border-radius: 50%; background: #f0e4df; color: var(--accent); font-size: 1.7rem; }
 .form-placeholder h3 { margin-bottom: 8px; color: var(--ink); }
 .form-placeholder p { max-width: 300px; margin-bottom: 0; font-size: .9rem; }
 .form-frame iframe { display: block; width: 100%; min-height: 520px; border: 0; }
-.site-footer { padding: 30px 20px; background: var(--ink); color: var(--white); text-align: center; }
+.site-footer { padding: 30px 20px; background: var(--ink); color: var(--black); text-align: center; }
 .site-footer p { margin: 0 0 5px; font-weight: 700; }
 .site-footer small { color: #c6cbd0; font-size: .78rem; }
-.subpage-hero { padding-top: 100px; padding-bottom: 75px; background: var(--white); }
+.subpage-hero { padding-top: 100px; padding-bottom: 75px; background: var(--black); }
 .subpage-hero h1 { font-size: clamp(2.8rem, 6vw, 5rem); }
 .subpage-content { max-width: 900px; margin: 0 auto; padding: 60px 24px 110px; }
 .subpage-content h2 { margin-top: 38px; font-size: 1.8rem; }
