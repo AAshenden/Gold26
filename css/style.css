@@ -95,40 +95,21 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 .back-link { display: inline-block; margin-top: 25px; color: var(--accent-dark); font-weight: 800; text-decoration: none; }
 
 /*aiden change this if the images dont wrap correctly. also just separate it if needed ok thnak you*/
-img.member-image {
-	display: block;
-	width: 100%;
-	object-fit: cover;
-}
-img.hero-image {
-	display: block;
-	height: 100%;
-	object-fit: block;
-}
+img.member-image { display: block; width: 100%; object-fit: cover; }
+img.hero-image { display: block; height: 100%; object-fit: block; }
 
-/*figure this out*/
+/*figure this out - this is the divider - do i need this
 img.break-image {
 	width: 200%;
 	height: 200px;
-	object-fit: fit; /*fit or cover idkkk*/
+	object-fit: fit;
 	display: block;
 }
-
-.boldonse-regular {
-  font-family: "Boldonse", system-ui;
-  font-weight: 400;
-  font-style: normal;
-}
+*/
 
 /* remove scroll bar */
-html {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-/* ditto */
-html::-webkit-scrollbar {
-  display: none;
-}
+html { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar { display: none; }
 
 
 @media (max-width: 800px) {
@@ -154,13 +135,8 @@ html::-webkit-scrollbar {
 }
 
 /*ANIMATIONS FOR TOP OF PAGE*/
-.hero-copy {
-	animation: hero-slide-left 1s ease-out both;
-}
-
-.hero-image {
-	animation: hero-slide-right 1s ease-out both;
-}
+.hero-copy { animation: hero-slide-left 1s ease-out both; }
+.hero-image { animation: hero-slide-right 1s ease-out both; }
 
 @keyframes hero-slide-left {
 	from {
@@ -209,22 +185,7 @@ html::-webkit-scrollbar {
 }
 
 /* mobile */
-@media (max-width: 600px) {
-	.member-card {
-		flex-basis: 210px;
-		width: 210px;
-	}
-	.member-track {
-		gap: 14px;
-	}
-}
+@media (max-width: 600px) { .member-card { flex-basis: 210px; width: 210px; } .member-track { gap: 14px; } }
 
 /* losers */
-@media (prefers-reduced-motion: reduce) {
-		.member-track {
-		animation: none;
-	}
-	.member-marquee {
-		overflow-x: auto;
-	}
-}
+@media (prefers-reduced-motion: reduce) { .member-track { animation: none; } .member-marquee { overflow-x: auto; } }
