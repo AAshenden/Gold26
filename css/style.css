@@ -1,5 +1,5 @@
 :root {
-	--ink: #f5ff6c;
+	--ink: #edd35c;
 	--muted: #bdb298;
 	--paper: #121211;
 	--black: #000000;
@@ -26,7 +26,7 @@ a { color: inherit; }
 .brand { text-decoration: none; font-size: 1.05rem; font-weight: 900; letter-spacing: .12em; white-space: nowrap; }
 
 .quick-nav { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: clamp(12px, 2vw, 28px); }
-.quick-nav a { font-size: .84rem; font-weight: 700; text-decoration: none; color: #444b54; transition: color .2s ease; }
+.quick-nav a { font-size: .84rem; font-weight: 700; text-decoration: none; color: #f0cb67; transition: color .2s ease; }
 .quick-nav a:hover, .quick-nav a:focus-visible { color: var(--accent); }
 
 main { overflow: clip; }
@@ -46,29 +46,22 @@ h1 { max-width: 620px; margin-bottom: 20px; font-size: clamp(3rem, 6.5vw, 6rem);
 
 .hero-image { min-height: 390px; aspect-ratio: 1.18; border-radius: 3px; }
 
-.image-divider { min-height: 20px; display: flex; justify-content: center; align-items: center; background: #d8d2c8; border-block: 1px solid #c9c2b8; color: #716b62; }
-.image-divider span { font-size: .72rem; font-weight: 800; letter-spacing: .2em; }
+/*DIVIDER IMAGE, THE GOLD RIBBON */
+.image-divider { min-height: 40px; display: flex; justify-content: center; align-items: center; }
 
 .members { background: var(--black); }
 .section-heading { max-width: 680px; margin: 0 auto 42px; text-align: center; }
 h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.05; letter-spacing: -.05em; }
 .section-heading > p:last-child { color: var(--muted); }
 
-.member-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 22px; }
 .member-card { margin: 0; min-width: 0; }
 .member-image { width: 100%; aspect-ratio: 1.45; }
 .member-card figcaption { display: flex; flex-direction: column; gap: 2px; padding-top: 13px; }
 .member-card figcaption strong { font-size: .98rem; }
 .member-card figcaption span { color: var(--muted); font-size: .86rem; }
 
-.values { display: grid; grid-template-columns: 1fr .8fr; gap: clamp(45px, 9vw, 130px); align-items: center; }
-.values-copy h2 { max-width: 520px; }
-.values-copy p:not(.eyebrow) { max-width: 590px; color: var(--muted); }
-.values-side { border-top: 1px solid var(--line); }
-.value-point { display: grid; grid-template-columns: 48px 1fr; gap: 15px; align-items: start; padding: 20px 0; border-bottom: 1px solid var(--line); }
-.value-point > span { color: var(--accent); font-size: .78rem; font-weight: 900; letter-spacing: .1em; padding-top: 3px; }
-.value-point p { margin: 0; color: var(--muted); font-size: .9rem; }
-.value-point strong { display: inline-block; margin-bottom: 4px; color: var(--ink); font-size: 1rem; }
+.values { display: grid; align-items: center; }
+.values-copy p:not(.eyebrow) { color: var(--muted); }
 
 .learn-more { background: var(--black); }
 .learn-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
@@ -91,7 +84,7 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 
 .site-footer { padding: 30px 20px; background: var(--ink); color: var(--black); text-align: center; }
 .site-footer p { margin: 0 0 5px; font-weight: 700; }
-.site-footer small { color: #c6cbd0; font-size: .78rem; }
+.site-footer small { color: #141208; font-size: .78rem; }
 
 .subpage-hero { padding-top: 100px; padding-bottom: 75px; background: var(--black); }
 .subpage-hero h1 { font-size: clamp(2.8rem, 6vw, 5rem); }
@@ -102,10 +95,15 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 .back-link { display: inline-block; margin-top: 25px; color: var(--accent-dark); font-weight: 800; text-decoration: none; }
 
 /*aiden change this if the images dont wrap correctly. also just separate it if needed ok thnak you*/
-img.hero-image, img.member-image {
+img.member-image {
 	display: block;
 	width: 100%;
 	object-fit: cover;
+}
+img.hero-image {
+	display: block;
+	height: 100%;
+	object-fit: block;
 }
 
 /*figure this out*/
@@ -121,6 +119,17 @@ img.break-image {
   font-weight: 400;
   font-style: normal;
 }
+
+/* remove scroll bar */
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+/* ditto */
+html::-webkit-scrollbar {
+  display: none;
+}
+
 
 @media (max-width: 800px) {
 	:root { --header-height: 104px; }
@@ -142,4 +151,80 @@ img.break-image {
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
 	*, *::before, *::after { transition-duration: .01ms !important; }
+}
+
+/*ANIMATIONS FOR TOP OF PAGE*/
+.hero-copy {
+	animation: hero-slide-left 1s ease-out both;
+}
+
+.hero-image {
+	animation: hero-slide-right 1s ease-out both;
+}
+
+@keyframes hero-slide-left {
+	from {
+		opacity: 0;
+		transform: translateX(-100px);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes hero-slide-right {
+	from {
+		opacity: 0;
+		transform: translateX(100px);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+/* losers who want no motion */
+@media (prefers-reduced-motion: reduce) {
+	.hero-copy,
+	.hero-image {
+		animation: none;
+	}
+}
+
+/* team scroller */
+.member-marquee { width: 100%; overflow: hidden; }
+.member-track { display: flex; width: max-content; gap: 22px; animation: member-scroll 45s linear infinite; }
+.member-card { flex: 0 0 260px; width: 260px; margin: 0; }
+.member-image { width: 100%; aspect-ratio: 1.45; } /*this keeps it consistent*/
+.member-marquee:hover .member-track { animation-play-state: paused; } /* pause when hovering */
+
+@keyframes member-scroll {
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+/* mobile */
+@media (max-width: 600px) {
+	.member-card {
+		flex-basis: 210px;
+		width: 210px;
+	}
+	.member-track {
+		gap: 14px;
+	}
+}
+
+/* losers */
+@media (prefers-reduced-motion: reduce) {
+		.member-track {
+		animation: none;
+	}
+	.member-marquee {
+		overflow-x: auto;
+	}
 }
