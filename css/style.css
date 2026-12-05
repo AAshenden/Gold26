@@ -59,6 +59,9 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 .member-card figcaption { display: flex; flex-direction: column; gap: 2px; padding-top: 13px; }
 .member-card figcaption strong { font-size: .98rem; }
 .member-card figcaption span { color: var(--muted); font-size: .86rem; }
+.member-pvp figcaption { display: flex; flex-direction: column; gap: 2px; padding-top: 13px; }
+.member-pvp figcaption strong { font-size: .98rem; }
+.member-pvp figcaption span { color: var(--muted); font-size: .86rem; }
 
 .values { display: grid; align-items: center; }
 .values-copy p:not(.eyebrow) { color: var(--muted); }
@@ -96,16 +99,7 @@ h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.
 
 /*aiden change this if the images dont wrap correctly. also just separate it if needed ok thnak you*/
 img.member-image { display: block; width: 100%; object-fit: cover; }
-img.hero-image { display: block; height: 100%; object-fit: block; }
-
-/*figure this out - this is the divider - do i need this
-img.break-image {
-	width: 200%;
-	height: 200px;
-	object-fit: fit;
-	display: block;
-}
-*/
+img.hero-image { display: block; height: 500px; object-fit: block; }
 
 /* remove scroll bar */
 html { scrollbar-width: none; -ms-overflow-style: none; }
@@ -170,11 +164,11 @@ html::-webkit-scrollbar { display: none; }
 
 /* team scroller */
 .member-marquee { width: 100%; overflow: hidden; }
+.member-presvicepres { display: flex; gap: 34px; justify-content: center;}
 .member-pvp { flex: 0 0 390px; width: 390px; margin: 0; }
 .member-track { display: flex; width: max-content; gap: 22px; animation: member-scroll 75s linear infinite; }
 .member-card { flex: 0 0 260px; width: 260px; margin: 0; }
 .member-image { width: 100%; aspect-ratio: 1.45; } /*this keeps it consistent*/
-.member-marquee:hover .member-track { animation-play-state: paused; } /* pause when hovering */
 
 @keyframes member-scroll {
 	from {
