@@ -170,7 +170,8 @@ html::-webkit-scrollbar { display: none; }
 
 /* team scroller */
 .member-marquee { width: 100%; overflow: hidden; }
-.member-track { display: flex; width: max-content; gap: 22px; animation: member-scroll 45s linear infinite; }
+.member-pvp { flex: 0 0 390px; width: 390px; margin: 0; }
+.member-track { display: flex; width: max-content; gap: 22px; animation: member-scroll 75s linear infinite; }
 .member-card { flex: 0 0 260px; width: 260px; margin: 0; }
 .member-image { width: 100%; aspect-ratio: 1.45; } /*this keeps it consistent*/
 .member-marquee:hover .member-track { animation-play-state: paused; } /* pause when hovering */
@@ -185,7 +186,7 @@ html::-webkit-scrollbar { display: none; }
 }
 
 /* mobile */
-@media (max-width: 600px) { .member-card { flex-basis: 210px; width: 210px; } .member-track { gap: 14px; } }
+@media (max-width: 600px) { .member-card { flex-basis: 210px; width: 210px; } .member-card { flex-basis: 290px; width: 290px; } .member-track { gap: 14px; } }
 
 /* losers */
 @media (prefers-reduced-motion: reduce) { .member-track { animation: none; } .member-marquee { overflow-x: auto; } }
