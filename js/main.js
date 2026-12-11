@@ -1,4 +1,4 @@
-// Smooth-scroll support for in-page navigation. CSS also provides a fallback.
+// Smooth-scroll support for navigation
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener('click', (event) => {
     const target = document.querySelector(link.getAttribute('href'));
