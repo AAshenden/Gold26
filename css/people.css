@@ -1,0 +1,60 @@
+/* uses the header, footer, and color variables from style.css. */
+
+.people-page {
+  width: min(1100px, calc(100% - 2.5rem));
+  margin: 0 auto;
+  padding: clamp(2.5rem, 6vw, 5rem) 0;
+}
+
+.people-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.people-image-wrap {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.people-image {
+  display: block;
+  width: 100%;
+  max-height: 580px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.people-bio {
+  max-width: 720px;
+  margin: 2rem auto 0;
+}
+
+.people-bio h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.15;
+}
+
+.people-bio p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .people-page {
+    width: min(100% - 1.5rem, 1100px);
+  }
+
+  .people-image-placeholder {
+    min-height: 200px;
+  }
+
+  .people-bio {
+    margin-top: 1.4rem;
+  }
+}
